@@ -45,6 +45,8 @@ Para usar la interfaz de consola en lugar de la web, ejecuta `python main.py --t
 
 Las respuestas de un modelo de lenguaje pueden contener errores; comprueba la información importante antes de utilizarla.
 
+
+## Preguntas EXTRA
 1. En el Tema 2 conectaréis un LLM real. ¿Qué clase o clases tendréis que crear y cuáles tendréis que
 modificar? ¿Por qué?
 En NEXO crearíamos ModeloLLM en modelo_llm.py. Hereda de Modelo y se encarga de conectar con la API de Groq, transmitir la respuesta por fragmentos y registrar el uso de tokens. También aprovecha ModeloReglas para detectar cuándo una petición debe ejecutar una herramienta.
